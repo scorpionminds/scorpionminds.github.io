@@ -28,3 +28,10 @@ li { margin: 4px 0; }
 .card p { margin: 0 0 6px; }
 footer { border-top: 2px solid var(--line); max-width: 760px; margin: 0 auto; padding: 16px 20px 30px; color: var(--mute); font-size: 14px; }
 footer a { color: var(--mute); }
+
+/* Scorpion Minds (studio) header, home page only: navy + gold, the constellation scorpion. The app pages keep their own look. */
+.top.studio { background: #001E40 radial-gradient(ellipse at 25% 50%, #0b3a6e 0%, #001E40 70%); border-bottom: 3px solid #F0BE46; }
+.top.studio img { width: 64px; height: 64px; border: 0; border-radius: 0; background: none; }
+.top.studio .brand { font-style: normal; font-weight: 700; letter-spacing: .22em; color: #F6F4EC; font-size: 20px; }
+.top.studio .brand b { color: #F0BE46; font-weight: 700; }
+.top.studio .brand small { color: #b9c4d6; letter-spacing: .02em; font-weight: 500; font-size: 13.5px; margin-top: 4px; }
